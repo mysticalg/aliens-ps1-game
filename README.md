@@ -22,3 +22,5 @@ Controls:
 Sources live in `src/*.js`. Build with `cat src/*.js > campaign.js`. Test with `node tests/camp.js desktop|phone 1,2,3 outdir`.
 
 [Buy me a coffee](https://buymeacoffee.com/dhooksterm)
+
+Donate with crypto — Solana (SOL): `G7UcLGoFL8fMuJk1D2eHBCtX8sLYedLZygg4kmK9Kwuw`
