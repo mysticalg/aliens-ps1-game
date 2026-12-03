@@ -20,3 +20,5 @@ Controls:
 - **Phone**: on-screen stick and FIRE button. Portrait is supported.
 
 Sources live in `src/*.js`. Build with `cat src/*.js > campaign.js`. Test with `node tests/camp.js desktop|phone 1,2,3 outdir`.
+
+[Buy me a coffee](https://buymeacoffee.com/dhooksterm)
